@@ -1,0 +1,143 @@
+# All unpinned blobs below are extracted from PQ83P02 NebulaAIOS 15 (AQ3A.240812.002)
+
+# ACDB
+vendor/etc/acdbdata/pineapple_mtp/MTP_acdb_cal.acdb
+vendor/etc/acdbdata/pineapple_mtp/MTP_workspaceFileXml.qwsp
+
+# Audio
+vendor/firmware/aw882xx_acf.bin
+
+# Camera
+vendor/lib64/camera/com.zte.eeprom.ov13b10_qvanise.so
+vendor/lib64/camera/com.zte.eeprom.ov20b40_panax.so
+vendor/lib64/camera/com.zte.eeprom.s5kjn1sq03_panax.so
+vendor/lib64/camera/com.zte.sensor.ov13b10_qvanise.so
+vendor/lib64/camera/com.zte.sensor.ov20b40_panax.so
+vendor/lib64/camera/com.zte.sensor.s5kjn1sq03_panax.so
+vendor/lib64/camera/com.zte.sensormodule.zte_ov13b10_normal_qvanise.bin
+vendor/lib64/camera/com.zte.sensormodule.zte_ov13b10_qvanise.bin
+vendor/lib64/camera/com.zte.sensormodule.zte_ov20b40_qvanise.bin
+vendor/lib64/camera/com.zte.sensormodule.zte_s5kjn1sq03_panax.bin
+vendor/lib64/camera/com.zte.tuned.zte_ov13b10_qvanise.bin
+vendor/lib64/camera/com.zte.tuned.zte_ov20b40_qvanise.bin
+vendor/lib64/camera/com.zte.tuned.zte_s5kjn1sq03_panax.bin
+vendor/lib64/camera/components/com.qti.stats.aec.so
+vendor/lib64/camera/components/com.qti.stats.af.so
+vendor/lib64/camera/components/com.zte.node.aicud.so
+vendor/lib64/camera/components/com.zte.node.capturepostprocess.so
+vendor/lib64/camera/components/com.zte.node.capturereprocess.so
+vendor/lib64/camera/components/com.zte.node.capturescale.so
+vendor/lib64/camera/components/com.zte.node.mcxrealtimepostprocess.so
+vendor/lib64/camera/components/com.zte.node.realtimepostprocess.so
+vendor/lib64/camera/components/com.zte.node.sat.so
+vendor/lib64/camera/components/com.zte.node.satpostprocess.so
+vendor/lib64/camera/components/libcamxevainterface.so
+vendor/lib64/com.qti.camx.chiiqutils.so
+vendor/lib64/com.qti.chiusecaseselector.so
+vendor/lib64/com.qti.feature2.afbrckt.so
+vendor/lib64/com.qti.feature2.anchorsync.so
+vendor/lib64/com.qti.feature2.demux.so
+vendor/lib64/com.qti.feature2.derivedoffline.so
+vendor/lib64/com.qti.feature2.fusion.so
+vendor/lib64/com.qti.feature2.generic.so
+vendor/lib64/com.qti.feature2.gs.sm8650.so
+vendor/lib64/com.qti.feature2.hdr.so
+vendor/lib64/com.qti.feature2.mcreprocrt.so
+vendor/lib64/com.qti.feature2.memcpy.so
+vendor/lib64/com.qti.feature2.metadataserializer.so
+vendor/lib64/com.qti.feature2.mfsr.so
+vendor/lib64/com.qti.feature2.ml.so
+vendor/lib64/com.qti.feature2.mux.so
+vendor/lib64/com.qti.feature2.qcfa.so
+vendor/lib64/com.qti.feature2.rawhdr.so
+vendor/lib64/com.qti.feature2.realtimeserializer.so
+vendor/lib64/com.qti.feature2.rt.so
+vendor/lib64/com.qti.feature2.rtmcx.so
+vendor/lib64/com.qti.feature2.serializer.so
+vendor/lib64/com.qti.feature2.statsregeneration.so
+vendor/lib64/com.qti.feature2.stub.so
+vendor/lib64/com.qti.feature2.supres.so
+vendor/lib64/com.qti.feature2.swmf.so
+vendor/lib64/com.qualcomm.mcx.distortionmapper.so
+vendor/lib64/com.qualcomm.mcx.linearmapper.so
+vendor/lib64/com.qualcomm.mcx.nonlinearmapper.so
+vendor/lib64/com.qualcomm.mcx.policy.mfl.so
+vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
+vendor/lib64/hw/camera.qcom.sm8650.so
+vendor/lib64/hw/camera.qcom.so
+vendor/lib64/hw/com.qti.chi.offline.so
+vendor/lib64/hw/com.qti.chi.override.so
+vendor/lib64/libarcsoft_beautyshot_mid.so
+vendor/lib64/libcamerapostproc.so
+vendor/lib64/libcamxarcskinbeautiful.so
+vendor/lib64/libcamxncsdatafactory.so
+vendor/lib64/libchifeature2.so
+
+# Camera configs
+vendor/etc/camera/VNSConfig_4k.xml
+vendor/etc/camera/adaptive_shutter_config.xml
+vendor/etc/camera/adaptive_shutter_config_moon.xml
+vendor/etc/camera/adaptive_shutter_config_night.xml
+vendor/etc/camera/adaptive_shutter_config_renwen.xml
+vendor/etc/camera/beautiful_app/preference_beautify0.json
+vendor/etc/camera/beautiful_app/preference_beautify1.json
+vendor/etc/camera/beautiful_app/preference_beautify2.json
+vendor/etc/camera/camxoverridesettings.txt
+vendor/etc/camera/debug/camxoverridesettings.txt
+vendor/etc/camera/dualcam_cali.bin
+vendor/etc/camera/eisoverridesettings.txt
+vendor/etc/camera/icon/water_mark_drawable_black.argb
+vendor/etc/camera/icon/water_mark_drawable_black_eng.argb
+vendor/etc/camera/icon/water_mark_drawable_white.argb
+vendor/etc/camera/icon/water_mark_drawable_white_eng.argb
+vendor/etc/camera/icon/water_mark_time.config
+vendor/etc/camera/mfnr_network_denoise_config.xml
+vendor/etc/camera/mfnr_network_denoise_config_moon.xml
+vendor/etc/camera/mfnr_network_denoise_config_night.xml
+vendor/etc/camera/mfnr_network_denoise_config_renwen.xml
+vendor/etc/camera/mfnr_network_denoise_config_underdisplay.xml
+
+# Camera firmware
+vendor/firmware/CAMERA_ICP.b20
+vendor/firmware/CAMERA_ICP.mbn
+vendor/firmware/CAMERA_ICP.mdt
+
+# Display
+vendor/etc/display/qdcm_calib_data_hx8394d_144hz_video_mode_panel_with_DSC.json
+vendor/etc/display/qdcm_calib_data_nt36672e_lcd_video_mode_dsi_novatek_panel_with_DSC.json
+vendor/etc/display/qdcm_calib_data_nt36672e_lcd_video_mode_dsi_novatek_panel_without_DSC.json
+
+# EVA firmware
+vendor/firmware/evass.b19
+vendor/firmware/evass.mbn
+vendor/firmware/evass.mdt
+
+# Fingerprint
+vendor/lib64/hw/fingerprint.silead.default.so
+vendor/lib64/libsl_fp_impl.so
+
+# Graphics
+vendor/firmware/gen70900_zap.mbn
+
+# Media configs
+vendor/etc/media_profiles_pineapple.xml
+
+# Sensors
+vendor/etc/sensors/config/json.lst
+vendor/etc/sensors/config/lanai_ak991x_0.json
+vendor/etc/sensors/config/lanai_fcal_ak991x_0.json
+vendor/etc/sensors/config/lanai_icm4x6xx_0.json
+vendor/etc/sensors/config/lanai_lsm6dso_0.json
+vendor/etc/sensors/config/lanai_mtp_ak991x_0.json
+vendor/etc/sensors/config/lanai_stk3a8x.json
+vendor/lib64/sensors.qsh.so
+
+# Thermal
+vendor/etc/thermal-engine.conf
+
+# Touchscreen firmware
+vendor/firmware/novatek_ts_fw.bin
+vendor/firmware/novatek_ts_mp.bin
+
+# VPU firmware
+vendor/firmware/vpu33_4v.mbn

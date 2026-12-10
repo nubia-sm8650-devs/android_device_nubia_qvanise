@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="config_hotswapCapable">false</bool>
+    <bool name="config_dozeAlwaysOnDisplayAvailable">false</bool>
+    <bool name="config_dozePulsePickup">false</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">false</bool>
+    <string name="config_dozeUdfpsLongPressSensorType" translatable="false"></string>
+    <bool name="config_screen_off_udfps_enabled">false</bool>
+    <bool name="config_fillMainBuiltInDisplayCutout">false</bool>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false"></string>
+    <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false"></string>
+    <string name="config_mainDisplayShape" translatable="false"></string>
+    <integer name="config_defaultPeakRefreshRate">144</integer>
+    <bool name="config_enableHapticTextHandle">false</bool>
+
+    <!-- Stock pq83p02 LCD brightness and auto-brightness calibration -->
+    <item format="float" name="config_screenBrightnessSettingMinimumFloat" type="dimen">-2</item>
+    <item format="float" name="config_screenBrightnessSettingMaximumFloat" type="dimen">-2</item>
+    <item format="float" name="config_screenBrightnessSettingDefaultFloat" type="dimen">-2</item>
+    <item format="float" name="config_screenBrightnessDimFloat" type="dimen">0.05</item>
+
+    <integer name="config_screenBrightnessSettingMinimum">1</integer>
+    <integer name="config_screenBrightnessSettingMaximum">255</integer>
+    <integer name="config_screenBrightnessSettingDefault">102</integer>
+    <integer name="config_screenBrightnessDim">10</integer>
+
+    <integer name="config_autoBrightnessBrighteningLightDebounce">1000</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">6000</integer>
+
+    <integer-array name="config_autoBrightnessLevels">
+        <item>10</item>
+        <item>50</item>
+        <item>100</item>
+        <item>350</item>
+        <item>420</item>
+        <item>1200</item>
+        <item>1500</item>
+        <item>3000</item>
+        <item>5000</item>
+    </integer-array>
+
+    <array name="config_autoBrightnessDisplayValuesNits">
+        <item>5.53</item>
+        <item>53.66</item>
+        <item>71.89</item>
+        <item>102.1</item>
+        <item>113.3</item>
+        <item>153.03</item>
+        <item>196.26</item>
+        <item>246.81</item>
+        <item>315</item>
+        <item>424.63</item>
+    </array>
+
+    <integer-array name="config_screenBrightnessBacklight">
+        <item>0</item>
+        <item>2</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+        <item>35</item>
+        <item>40</item>
+        <item>45</item>
+        <item>50</item>
+        <item>55</item>
+        <item>60</item>
+        <item>65</item>
+        <item>70</item>
+        <item>75</item>
+        <item>80</item>
+        <item>85</item>
+        <item>90</item>
+        <item>95</item>
+        <item>100</item>
+        <item>105</item>
+        <item>110</item>
+        <item>115</item>
+        <item>120</item>
+        <item>125</item>
+        <item>130</item>
+        <item>135</item>
+        <item>140</item>
+        <item>145</item>
+        <item>150</item>
+        <item>155</item>
+        <item>160</item>
+        <item>165</item>
+        <item>170</item>
+        <item>175</item>
+        <item>180</item>
+        <item>185</item>
+        <item>190</item>
+        <item>195</item>
+        <item>200</item>
+        <item>205</item>
+        <item>210</item>
+        <item>215</item>
+        <item>220</item>
+        <item>225</item>
+        <item>230</item>
+        <item>235</item>
+        <item>240</item>
+        <item>245</item>
+        <item>250</item>
+        <item>255</item>
+    </integer-array>
+
+    <array name="config_screenBrightnessNits">
+        <item>0.0</item>
+        <item>2.85</item>
+        <item>7.69</item>
+        <item>16.93</item>
+        <item>26.04</item>
+        <item>35.26</item>
+        <item>44.48</item>
+        <item>53.66</item>
+        <item>62.65</item>
+        <item>71.89</item>
+        <item>80.98</item>
+        <item>90.04</item>
+        <item>99</item>
+        <item>108.19</item>
+        <item>117.78</item>
+        <item>126.49</item>
+        <item>135.47</item>
+        <item>144.242</item>
+        <item>153.03</item>
+        <item>161.673</item>
+        <item>170.41</item>
+        <item>179.01</item>
+        <item>187.64</item>
+        <item>196.26</item>
+        <item>204.54</item>
+        <item>213.07</item>
+        <item>221.29</item>
+        <item>229.97</item>
+        <item>230.06</item>
+        <item>246.81</item>
+        <item>255.1</item>
+        <item>263.09</item>
+        <item>271.55</item>
+        <item>279.95</item>
+        <item>287.919</item>
+        <item>295.433</item>
+        <item>303.68</item>
+        <item>311.9</item>
+        <item>320.21</item>
+        <item>327.81</item>
+        <item>335.29</item>
+        <item>342.44</item>
+        <item>350.88</item>
+        <item>358.87</item>
+        <item>366.47</item>
+        <item>374.54</item>
+        <item>381.54</item>
+        <item>388.62</item>
+        <item>395.96</item>
+        <item>403.4</item>
+        <item>410.55</item>
+        <item>417.59</item>
+        <item>424.63</item>
+    </array>
+
+    <integer-array name="config_ambientThresholdLevels">
+        <item>10</item>
+        <item>30</item>
+        <item>50</item>
+    </integer-array>
+
+    <integer-array name="config_ambientBrighteningThresholds">
+        <item>100</item>
+        <item>100</item>
+        <item>100</item>
+        <item>100</item>
+    </integer-array>
+
+    <integer-array name="config_ambientDarkeningThresholds">
+        <item>950</item>
+        <item>850</item>
+        <item>500</item>
+        <item>200</item>
+    </integer-array>
+
+    <array name="config_screenThresholdLevels" />
+
+    <integer-array name="config_screenBrighteningThresholds">
+        <item>100</item>
+    </integer-array>
+
+    <integer-array name="config_screenDarkeningThresholds">
+        <item>200</item>
+    </integer-array>
+</resources>

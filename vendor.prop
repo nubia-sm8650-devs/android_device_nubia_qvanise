@@ -1,0 +1,28 @@
+# Audio
+ro.audio.monitorRotation=true
+
+# Camera
+ro.vendor.feature.camera_physical_count=2
+ro.vendor.feature.camera_series_info=NubiaPadPQ83P02
+ro.vendor.feature.nubia.exif.module=Nubia_PAD
+ro.vendor.product.ztename=nubia Pad Pro
+
+# Display
+ro.sf.lcd_density=400
+vendor.display.lcd_density=400
+ro.surface_flinger.use_content_detection_for_refresh_rate=true
+vendor.display.enable_optimize_refresh=0
+vendor.display.disable_dynamic_fps=1
+vendor.display.disable_metadata_dynamic_fps=1
+debug.sf.disable_client_composition_cache=1
+persist.sys.sf.native_mode=0
+vendor.display.disable_cwb_idle_fallback=1
+
+# Fingerprint
+ro.vendor.feature.sysui_fingerprint_under_lcd=false
+ro.vendor.feature.zte_underscreen_fingerprint_enable=false
+
+# Tablet / Wi-Fi only
+ro.radio.noril=yes
+ro.vendor.feature.zte_tablet_enable=true
+ro.vendor.feature.zte_feature_no_vibrator=true

@@ -1,0 +1,4 @@
+on property:vendor.display.target.version=*
+    setprop vendor.display.enable_spec_fence 0
+    setprop vendor.display.lcd_density 400
+    setprop vendor.display.disable_cwb_idle_fallback 1
